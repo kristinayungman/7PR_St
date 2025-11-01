@@ -1,0 +1,3 @@
+﻿  pr7_ST.cpp
+C:\пр31Гариев\Системное\pr7_ST\pr7_ST\pr7_ST.cpp(27,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr7_ST.vcxproj -> C:\пр31Гариев\Системное\pr7_ST\pr7_ST\x64\Debug\pr7_ST.exe
